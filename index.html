@@ -223,7 +223,7 @@ var P14P={"Cambio display Premium":"299 €","Cambio display LCD":"179 €","Sos
 var PRICES={"iphone-x":PXX,"iphone-xr":PXR,"iphone-xs":PX,"iphone-xs-max":PX,"iphone-11":P11,"iphone-11-pro":P11P,"iphone-11-pro-max":P11P,"iphone-12-mini":P12,"iphone-12":P12,"iphone-12-pro":P12,"iphone-12-pro-max":P12,"iphone-13-mini":P13,"iphone-13":P13,"iphone-13-pro":P13,"iphone-13-pro-max":P13,"iphone-14":P14,"iphone-14-plus":P14,"iphone-14-pro":P14P,"iphone-14-pro-max":P14P};
 var IPHONES=["X","XR","XS","XS Max","11","11 Pro","11 Pro Max","12 mini","12","12 Pro","12 Pro Max","13 mini","13","13 Pro","13 Pro Max","14","14 Plus","14 Pro","14 Pro Max","15","15 Plus","15 Pro","15 Pro Max","16","16 Plus","16 Pro","16 Pro Max","16e","17e","17","Air","17 Pro","17 Pro Max"];
 var PHONE_REP=["Cambio display","Sostituzione batteria Premium","Sostituzione fotocamera posteriore","Sostituzione vetrino fotocamere","Sostituzione connettore di ricarica o altri flat","Sostituzione cassa orecchio","Sostituzione scocca completa","Riparazione scheda madre","Danni da liquidi (diagnosi)"];
-var INCELL=["iphone-x","iphone-xs","iphone-xs-max","iphone-12-mini","iphone-12","iphone-12-pro","iphone-12-pro-max"];
+var INCELL=["iphone-x","iphone-xs","iphone-xs-max"];
 var NOGL=[];
 var dq={},gq={},bq={},btq={};
 var GLASS=["iphone-x","iphone-xr","iphone-xs","iphone-xs-max","iphone-11","iphone-11-pro","iphone-11-pro-max","iphone-12-mini","iphone-12","iphone-12-pro","iphone-12-pro-max","iphone-13-mini","iphone-13","iphone-13-pro","iphone-13-pro-max","iphone-14","iphone-14-plus","iphone-14-pro","iphone-14-pro-max","iphone-15","iphone-15-plus","iphone-15-pro","iphone-15-pro-max","iphone-16","iphone-16-plus","iphone-16-pro","iphone-16-pro-max"];
@@ -238,6 +238,7 @@ Object.keys(MODELS).forEach(function(s){if(!PRICES[s]["Sostituzione batteria Pre
 Object.keys(MODELS).forEach(function(s){if(/^iphone-(17|air)/.test(s))return;PRICES[s]["Sostituzione batteria originale"]=/^iphone-16/.test(s)?"149 €":"119 €"});
 Object.keys(MODELS).forEach(function(s){if(!PRICES[s]["Sostituzione connettore di ricarica o altri flat"])PRICES[s]["Sostituzione connettore di ricarica o altri flat"]="89 €";if(GLASS.indexOf(s)<0&&NOGL.indexOf(s)<0)PRICES[s]["Sostituzione vetro posteriore compatibile"]="90 €"});
 [["iphone-11-pro","Premium"],["iphone-11-pro-max","Premium"],["iphone-14","LCD"],["iphone-14-plus","LCD"],["iphone-14-pro","LCD"],["iphone-14-pro-max","LCD"]].map(function(r){var p=PRICES[r[0]];return [p,p["Cambio display "+r[1]]]}).forEach(function(x){x[0]["Cambio display"]=x[1];delete x[0]["Cambio display Premium"];delete x[0]["Cambio display LCD"]});
+["iphone-12-mini","iphone-12","iphone-12-pro","iphone-12-pro-max"].forEach(function(s){var p=PRICES[s];p["Cambio display"]="119 €";delete p["Cambio display Premium"];delete p["Cambio display LCD"]});
 PRICES["iphone-air"]={};
 [[/^iphone-(x|xs|xr|xs-max)$/,60],[/^iphone-11/,80],[/^iphone-12/,90],[/^iphone-13/,100],[/^iphone-14(-plus)?$/,90],[/^iphone-14-pro/,110],[/^iphone-15/,90],[/^iphone-16(-|$)/,90]].forEach(function(r){Object.keys(MODELS).forEach(function(s){if(r[0].test(s)){var k=GLASS.indexOf(s)>-1?"Rigenerazione scocca: sostituzione del solo vetro posteriore":"Sostituzione vetro posteriore compatibile";PRICES[s][k]=r[1]+" €"}})});
 PRICES["iphone-x"]["Rigenerazione scocca: sostituzione del solo vetro posteriore"]="70 €";
