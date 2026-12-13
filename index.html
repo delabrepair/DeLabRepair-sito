@@ -4,8 +4,6 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>DeLabRepair – Microsoldering</title>
-<link rel="canonical" href="https://delabrepair.it/">
-<meta property="og:url" content="https://delabrepair.it/">
 <meta name="description" content="Riparazione iPhone, iPad e console a Messina con microsaldatura a livello di componente. Preventivo online, spedizione in tutta Italia, garanzia 6 mesi.">
 <meta property="og:title" content="DeLabRepair – Riparazioni iPhone, iPad e console a Messina">
 <meta property="og:description" content="Microsaldatura e diagnosi strumentale. Preventivo online e spedizione in tutta Italia. Garanzia 6 mesi.">
@@ -137,6 +135,8 @@ section{padding:56px 0}
 .chat svg{width:30px;height:30px;fill:currentColor}
 footer{padding:24px 0;color:var(--muted);font-size:.9rem}
 </style>
+<link rel="canonical" href="https://delabrepair.it/">
+<meta property="og:url" content="https://delabrepair.it/">
 </head>
 <body>
 <div class="topbar"><div class="wrap"><header class="top">
@@ -235,6 +235,7 @@ Object.keys(MODELS).forEach(function(s){if(!PRICES[s])PRICES[s]={};PRICES[s]["Pe
 [[/^iphone-(xs|xr)/,100],[/^iphone-12(-|$)/,140],[/^iphone-13(-|$)/,150],[/^iphone-14(-|$)/,160],[/^iphone-15(-|$)/,160],[/^iphone-16(-|e|$)/,220]].forEach(function(r){Object.keys(MODELS).forEach(function(s){if(r[0].test(s))PRICES[s]["Riparazione scheda madre"]=r[1]+" €"})});
 Object.keys(MODELS).forEach(function(s){if(/^iphone-(1[56](-|$)|16e)/.test(s))PRICES[s]["Cambio display"]=/pro/.test(s)?"179 €":"139 €"});
 Object.keys(MODELS).forEach(function(s){if(!PRICES[s]["Sostituzione batteria Premium"])PRICES[s]["Sostituzione batteria Premium"]="89 €"});
+Object.keys(MODELS).forEach(function(s){if(/^iphone-(17|air)/.test(s))return;PRICES[s]["Sostituzione batteria originale"]=/^iphone-16/.test(s)?"149 €":"119 €"});
 Object.keys(MODELS).forEach(function(s){if(!PRICES[s]["Sostituzione connettore di ricarica o altri flat"])PRICES[s]["Sostituzione connettore di ricarica o altri flat"]="89 €";if(GLASS.indexOf(s)<0&&NOGL.indexOf(s)<0)PRICES[s]["Sostituzione vetro posteriore compatibile"]="90 €"});
 PRICES["iphone-air"]={};
 [[/^iphone-(x|xs|xr|xs-max)$/,60],[/^iphone-11/,80],[/^iphone-12/,90],[/^iphone-13/,100],[/^iphone-14(-plus)?$/,90],[/^iphone-14-pro/,110],[/^iphone-15/,90],[/^iphone-16(-|$)/,90]].forEach(function(r){Object.keys(MODELS).forEach(function(s){if(r[0].test(s)){var k=GLASS.indexOf(s)>-1?"Rigenerazione scocca: sostituzione del solo vetro posteriore":"Sostituzione vetro posteriore compatibile";PRICES[s][k]=r[1]+" €"}})});
