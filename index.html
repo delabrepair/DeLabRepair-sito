@@ -244,7 +244,7 @@ PRICES["iphone-16e"]["Cambio display"]="129 €";
 Object.keys(MODELS).forEach(function(s){if(/^iphone-16/.test(s)){PRICES[s]=Object.assign({},PRICES[s]);PRICES[s]["Sostituzione batteria Premium"]="99 €"}});
 ["iphone-x","iphone-xr","iphone-xs","iphone-xs-max","iphone-11","iphone-11-pro","iphone-11-pro-max"].forEach(function(s){PRICES[s]=Object.assign({},PRICES[s]);PRICES[s]["Sostituzione batteria Premium"]="70 €"});
 Object.keys(MODELS).forEach(function(s){if(/^iphone-(x|xr|xs|xs-max|11|11-pro|11-pro-max|12-mini|12|12-pro|12-pro-max)$/.test(s)){PRICES[s]=Object.assign({},PRICES[s]);PRICES[s]["Sostituzione connettore di ricarica o altri flat"]="80 €"}});
-["iphone-14","iphone-14-plus"].forEach(function(s){PRICES[s]=Object.assign({},PRICES[s]);PRICES[s]["Sostituzione connettore di ricarica o altri flat"]="89 €"});
+["iphone-13-mini","iphone-13","iphone-13-pro","iphone-13-pro-max","iphone-14","iphone-14-plus"].forEach(function(s){PRICES[s]=Object.assign({},PRICES[s]);PRICES[s]["Sostituzione connettore di ricarica o altri flat"]="90 €"});
 PRICES["iphone-air"]={};
 [[/^iphone-(x|xs|xr|xs-max)$/,60],[/^iphone-11/,80],[/^iphone-12/,90],[/^iphone-13/,100],[/^iphone-14(-plus)?$/,90],[/^iphone-14-pro/,110],[/^iphone-15/,90],[/^iphone-16(-|$)/,90]].forEach(function(r){Object.keys(MODELS).forEach(function(s){if(r[0].test(s)){var k=GLASS.indexOf(s)>-1?"Rigenerazione scocca: sostituzione del solo vetro posteriore":"Sostituzione vetro posteriore compatibile";PRICES[s][k]=r[1]+" €"}})});
 PRICES["iphone-x"]["Rigenerazione scocca: sostituzione del solo vetro posteriore"]="70 €";
