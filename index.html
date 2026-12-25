@@ -151,7 +151,7 @@ footer{padding:24px 0;color:var(--muted);font-size:.9rem}
 
 .xmas-banner{background:linear-gradient(90deg,#B71C1C,#2E7D32);color:#fff;text-align:center;padding:9px 16px;font-weight:700;font-size:.95rem;letter-spacing:.01em}
 .xmas-snow{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:40}
-.xmas-snow i{position:absolute;top:-12px;color:#fff;text-shadow:0 0 3px rgba(0,60,120,.55);font-style:normal;animation:xfall linear infinite}
+.xmas-snow i{position:absolute;top:-8px;border-radius:50%;background:#fff;box-shadow:0 0 2px rgba(0,60,120,.45);animation:xfall linear infinite}
 @keyframes xfall{to{transform:translate3d(var(--dx,20px),105vh,0) rotate(360deg)}}
 @media (prefers-reduced-motion:reduce){.xmas-snow{display:none}}
 
@@ -352,8 +352,7 @@ document.documentElement.classList.add("xmas");
 var lg=document.querySelector('img.logo');if(lg&&lg.parentNode){var wr=document.createElement('span');wr.className='xlogo';lg.parentNode.insertBefore(wr,lg);wr.appendChild(lg);wr.insertAdjacentHTML('beforeend','<svg class="xhat" viewBox="0 0 70 64" aria-hidden="true"><path d="M8 50C8 26 22 6 44 6c8 0 14 6 14 14 0 12 4 22 6 30z" fill="#D32F2F"/><path d="M44 6c12 4 14 18 14 30" fill="none" stroke="#B71C1C" stroke-width="3" opacity=".5"/><ellipse cx="35" cy="52" rx="32" ry="9" fill="#fff"/><circle cx="49" cy="7" r="7.5" fill="#fff"/></svg>')}
 var b=document.createElement("div");b.className="xmas-banner";b.textContent="🎄 Buone feste da DeLabRepair! 🎅";document.body.insertBefore(b,document.body.firstChild);
 if(window.matchMedia&&matchMedia("(prefers-reduced-motion:reduce)").matches)return;
-var w=document.createElement("div");w.className="xmas-snow";w.setAttribute("aria-hidden","true");var ch=["❄","❅","❆"];
-for(var i=0;i<26;i++){var f=document.createElement("i");f.textContent=ch[i%3];f.style.left=(Math.random()*100)+"%";f.style.fontSize=(10+Math.random()*14)+"px";f.style.opacity=.55+Math.random()*.4;f.style.animationDuration=(9+Math.random()*10)+"s";f.style.animationDelay=(-Math.random()*18)+"s";f.style.setProperty("--dx",(Math.random()*80-40)+"px");w.appendChild(f)}
+var w=document.createElement("div");w.className="xmas-snow";w.setAttribute("aria-hidden","true");for(var i=0;i<22;i++){var f=document.createElement("i");var z=2+Math.random()*2.5;f.style.width=f.style.height=z+"px";f.style.left=(Math.random()*100)+"%";f.style.opacity=.35+Math.random()*.4;f.style.animationDuration=(12+Math.random()*12)+"s";f.style.animationDelay=(-Math.random()*18)+"s";f.style.setProperty("--dx",(Math.random()*80-40)+"px");w.appendChild(f)}
 document.body.appendChild(w)}catch(e){}})();
 </script>
 </body>
