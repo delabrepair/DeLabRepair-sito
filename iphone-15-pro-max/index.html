@@ -110,6 +110,13 @@ section{padding:56px 0}
 .wcard{background:var(--surface);border:2px solid var(--line);border-radius:24px;padding:26px 22px;text-align:center}
 .wcard h3{font-size:1.05rem;text-transform:uppercase;letter-spacing:.02em;margin-bottom:.6em}
 .wcard p{margin:0 auto;color:var(--muted)}
+.faqs{margin-top:18px;display:grid;gap:10px}
+.faq{background:var(--surface);border:2px solid var(--line);border-radius:16px;padding:0 18px}
+.faq summary{cursor:pointer;font-weight:700;padding:16px 0;list-style:none;display:flex;justify-content:space-between;gap:12px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";font-size:1.4rem;line-height:1;color:var(--accent)}
+.faq[open] summary::after{content:"–"}
+.faq p{margin:0 0 16px;color:var(--muted)}
 .wcard.hl{border-color:var(--accent)}.wcard.hl h3{color:var(--accent)}
 .why{display:grid;gap:24px;margin-top:24px}
 @media(min-width:860px){.why{grid-template-columns:.8fr 1.2fr}}
@@ -137,6 +144,7 @@ section{padding:56px 0}
 .chat.wa{background:#25D366;bottom:calc(84px + env(safe-area-inset-bottom,0px))}
 footer{padding:24px 0;color:var(--muted);font-size:.9rem}
 </style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Dove si trova DeLabRepair?", "acceptedAnswer": {"@type": "Answer", "text": "Il laboratorio è a Messina. Riparazioni di iPhone, iPad e console con microsaldatura. Accettiamo anche dispositivi spediti da tutta Italia."}}, {"@type": "Question", "name": "Come ottengo un preventivo?", "acceptedAnswer": {"@type": "Answer", "text": "Scegli il dispositivo sul sito, aggiungi gli interventi al preventivo e invialo su Telegram o su WhatsApp. Ti rispondiamo con prezzo e tempi prima di iniziare qualsiasi intervento."}}, {"@type": "Question", "name": "Quanto costa la diagnosi?", "acceptedAnswer": {"@type": "Answer", "text": "L’acconto/diagnosi è di 30 €. Se decidi di procedere con la riparazione, i 30 € vengono scalati dal prezzo finale."}}, {"@type": "Question", "name": "Quanto tempo serve per una riparazione?", "acceptedAnswer": {"@type": "Answer", "text": "Le riparazioni classiche sono di norma pronte per la spedizione entro 48 ore dall’arrivo. Per la microsaldatura su telefoni che non si accendono, i danni da liquidi e le console i tempi possono arrivare a 15 giorni, da valutare caso per caso."}}, {"@type": "Question", "name": "C’è una garanzia sulla riparazione?", "acceptedAnswer": {"@type": "Answer", "text": "Sì, ogni riparazione è coperta da 6 mesi di garanzia."}}, {"@type": "Question", "name": "Posso spedire il dispositivo da fuori Messina?", "acceptedAnswer": {"@type": "Answer", "text": "Sì. Ci spedisci il dispositivo e te lo rispediamo riparato. Se lo desideri, organizziamo anche il ritiro. Il costo della spedizione te lo comunichiamo su Telegram o su WhatsApp. L’assicurazione non è compresa: se la desideri, chiedila espressamente."}}, {"@type": "Question", "name": "Come posso pagare?", "acceptedAnswer": {"@type": "Answer", "text": "Con carta, Apple Pay, Google Pay e PayPal tramite il nostro link di pagamento sicuro. Con PayPal puoi anche pagare in 3 rate, se disponibile. Accettiamo anche il bonifico bancario."}}, {"@type": "Question", "name": "Che differenza c’è tra display Premium e LCD?", "acceptedAnswer": {"@type": "Answer", "text": "Il display Premium offre una qualità migliore e un aspetto più vicino all’originale. Il display LCD costa meno ma ha una resa inferiore. Ti spieghiamo le differenze prima di procedere, così scegli tu."}}]}</script>
 <link rel="canonical" href="https://delabrepair.it/iphone-15-pro-max/">
 <meta property="og:url" content="https://delabrepair.it/iphone-15-pro-max/">
 <link rel="manifest" href="/manifest.webmanifest">
@@ -189,6 +197,11 @@ footer{padding:24px 0;color:var(--muted);font-size:.9rem}
    <div class="step"><h3>Ti diamo il prezzo</h3><p>Ti rispondiamo su Telegram con prezzo e tempi, prima di iniziare qualsiasi intervento.</p></div>
    <div class="step"><h3>Lo ricevi riparato</h3><p>Ti avvisiamo quando è pronto e, dopo il saldo, te lo rispediamo.</p></div>
   </div>
+ </div></section>
+
+ <section style="padding-top:0" id="faq"><div class="wrap">
+  <h2>Domande frequenti</h2>
+  <div class="faqs"><details class="faq"><summary>Dove si trova DeLabRepair?</summary><p>Il laboratorio è a Messina. Riparazioni di iPhone, iPad e console con microsaldatura. Accettiamo anche dispositivi spediti da tutta Italia.</p></details><details class="faq"><summary>Come ottengo un preventivo?</summary><p>Scegli il dispositivo sul sito, aggiungi gli interventi al preventivo e invialo su Telegram o su WhatsApp. Ti rispondiamo con prezzo e tempi prima di iniziare qualsiasi intervento.</p></details><details class="faq"><summary>Quanto costa la diagnosi?</summary><p>L’acconto/diagnosi è di 30 €. Se decidi di procedere con la riparazione, i 30 € vengono scalati dal prezzo finale.</p></details><details class="faq"><summary>Quanto tempo serve per una riparazione?</summary><p>Le riparazioni classiche sono di norma pronte per la spedizione entro 48 ore dall’arrivo. Per la microsaldatura su telefoni che non si accendono, i danni da liquidi e le console i tempi possono arrivare a 15 giorni, da valutare caso per caso.</p></details><details class="faq"><summary>C’è una garanzia sulla riparazione?</summary><p>Sì, ogni riparazione è coperta da 6 mesi di garanzia.</p></details><details class="faq"><summary>Posso spedire il dispositivo da fuori Messina?</summary><p>Sì. Ci spedisci il dispositivo e te lo rispediamo riparato. Se lo desideri, organizziamo anche il ritiro. Il costo della spedizione te lo comunichiamo su Telegram o su WhatsApp. L’assicurazione non è compresa: se la desideri, chiedila espressamente.</p></details><details class="faq"><summary>Come posso pagare?</summary><p>Con carta, Apple Pay, Google Pay e PayPal tramite il nostro link di pagamento sicuro. Con PayPal puoi anche pagare in 3 rate, se disponibile. Accettiamo anche il bonifico bancario.</p></details><details class="faq"><summary>Che differenza c’è tra display Premium e LCD?</summary><p>Il display Premium offre una qualità migliore e un aspetto più vicino all’originale. Il display LCD costa meno ma ha una resa inferiore. Ti spieghiamo le differenze prima di procedere, così scegli tu.</p></details></div>
  </div></section>
 
  <section style="padding-top:0"><div class="wrap">
