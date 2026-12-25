@@ -143,6 +143,14 @@ section{padding:56px 0}
 .btn.wa{background:#168a45;color:#fff;box-shadow:none}
 .chat.wa{background:#25D366;bottom:calc(84px + env(safe-area-inset-bottom,0px))}
 footer{padding:24px 0;color:var(--muted);font-size:.9rem}
+/* Tema natalizio: si attiva da solo dal 1 dicembre all'8 gennaio (vedi script in fondo) */
+.xmas .topbar{border-top-color:#C62828}
+.xmas-banner{background:linear-gradient(90deg,#B71C1C,#2E7D32);color:#fff;text-align:center;padding:9px 16px;font-weight:700;font-size:.95rem;letter-spacing:.01em}
+.xmas-snow{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:40}
+.xmas-snow i{position:absolute;top:-12px;color:#fff;text-shadow:0 0 3px rgba(0,60,120,.55);font-style:normal;animation:xfall linear infinite}
+@keyframes xfall{to{transform:translate3d(var(--dx,20px),105vh,0) rotate(360deg)}}
+@media (prefers-reduced-motion:reduce){.xmas-snow{display:none}}
+
 </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Dove si trova DeLabRepair?", "acceptedAnswer": {"@type": "Answer", "text": "Il laboratorio è a Messina. Riparazioni di iPhone, iPad e console con microsaldatura. Accettiamo anche dispositivi spediti da tutta Italia."}}, {"@type": "Question", "name": "Come ottengo un preventivo?", "acceptedAnswer": {"@type": "Answer", "text": "Scegli il dispositivo sul sito, aggiungi gli interventi al preventivo e invialo su Telegram o su WhatsApp. Ti rispondiamo con prezzo e tempi prima di iniziare qualsiasi intervento."}}, {"@type": "Question", "name": "Quanto costa la diagnosi?", "acceptedAnswer": {"@type": "Answer", "text": "L’acconto/diagnosi è di 30 €. Se decidi di procedere con la riparazione, i 30 € vengono scalati dal prezzo finale."}}, {"@type": "Question", "name": "Quanto tempo serve per una riparazione?", "acceptedAnswer": {"@type": "Answer", "text": "Le riparazioni classiche sono di norma pronte per la spedizione entro 48 ore dall’arrivo. Per la microsaldatura su telefoni che non si accendono, i danni da liquidi e le console i tempi possono arrivare a 15 giorni, da valutare caso per caso."}}, {"@type": "Question", "name": "C’è una garanzia sulla riparazione?", "acceptedAnswer": {"@type": "Answer", "text": "Sì, ogni riparazione è coperta da 6 mesi di garanzia."}}, {"@type": "Question", "name": "Posso spedire il dispositivo da fuori Messina?", "acceptedAnswer": {"@type": "Answer", "text": "Sì. Ci spedisci il dispositivo e te lo rispediamo riparato. Se lo desideri, organizziamo anche il ritiro. Il costo della spedizione te lo comunichiamo su Telegram o su WhatsApp. L’assicurazione non è compresa: se la desideri, chiedila espressamente."}}, {"@type": "Question", "name": "Come posso pagare?", "acceptedAnswer": {"@type": "Answer", "text": "Con carta, Apple Pay, Google Pay e PayPal tramite il nostro link di pagamento sicuro. Con PayPal puoi anche pagare in 3 rate, se disponibile. Accettiamo anche il bonifico bancario."}}, {"@type": "Question", "name": "Che differenza c’è tra display Premium e LCD?", "acceptedAnswer": {"@type": "Answer", "text": "Il display Premium ha caratteristiche molto simili all’originale. Il display LCD ha una qualità inferiore, ma utilizzabile, e ha alcune particolarità: scalda di più sia il telefono sia il display stesso, è più spesso di circa 1 mm, consuma circa il 30% di batteria in più e la luminosità si regola solo manualmente. Ti spieghiamo le differenze prima di procedere, così scegli tu."}}, {"@type": "Question", "name": "Se volessi un ricambio originale, si può avere?", "acceptedAnswer": {"@type": "Answer", "text": "Sì. Dove c’è disponibilità ti proponiamo la doppia scelta."}}, {"@type": "Question", "name": "Le batterie compatibili sono tutte uguali come qualità?", "acceptedAnswer": {"@type": "Answer", "text": "No. Le batterie per iPhone sono di alta qualità e le ritiriamo direttamente da un fornitore estero specifico. Per le altre marche valutiamo insieme in base a ciò che abbiamo e troviamo, per non deluderti."}}]}</script>
 <link rel="canonical" href="https://delabrepair.it/iphone-17/">
@@ -334,6 +342,15 @@ document.addEventListener("click",function(e){var b=e.target.closest("button[dat
 document.addEventListener("click",function(e){if(e.target.closest("#dapply")){var c=document.getElementById("dcode"),v=(c&&c.value||"").trim().toUpperCase();if(v==="BENVENUTO"){disc=true;show(false)}else{var m=document.getElementById("dmsg");if(m)m.textContent=v?"Codice non valido: controlla di averlo scritto bene.":"Scrivi il codice."}}else if(e.target.closest("#dremove")){disc=false;show(false)}});
 window.addEventListener("hashchange",function(){show(true)});
 show(true);
+</script>
+<script>
+(function(){try{var d=new Date(),m=d.getMonth()+1,g=d.getDate(),on=(m===12)||(m===1&&g<=8);if(location.search.indexOf("natale=1")>-1)on=true;if(location.search.indexOf("natale=0")>-1)on=false;if(!on)return;
+document.documentElement.classList.add("xmas");
+var b=document.createElement("div");b.className="xmas-banner";b.textContent="🎄 Buone feste da DeLabRepair! 🎅";document.body.insertBefore(b,document.body.firstChild);
+if(window.matchMedia&&matchMedia("(prefers-reduced-motion:reduce)").matches)return;
+var w=document.createElement("div");w.className="xmas-snow";w.setAttribute("aria-hidden","true");var ch=["❄","❅","❆"];
+for(var i=0;i<26;i++){var f=document.createElement("i");f.textContent=ch[i%3];f.style.left=(Math.random()*100)+"%";f.style.fontSize=(10+Math.random()*14)+"px";f.style.opacity=.55+Math.random()*.4;f.style.animationDuration=(9+Math.random()*10)+"s";f.style.animationDelay=(-Math.random()*18)+"s";f.style.setProperty("--dx",(Math.random()*80-40)+"px");w.appendChild(f)}
+document.body.appendChild(w)}catch(e){}})();
 </script>
 </body>
 </html>
